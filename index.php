@@ -2,10 +2,10 @@
 
 require("./PropertyConstant.php");
 
-use Produk;
+//use Pbo\Marketplace\Produk;
 
 //object
-//$produk = new Produk();
+use Produk;
 
 $produk->setKode('P0001')->setNama('Laptop')->setHarga(10000000)->setStok(5);
 
